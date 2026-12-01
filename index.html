@@ -904,6 +904,9 @@ const EXHIBS = [
  {t:"Krasner and Pollock: Past Continuous", start:null, end:"2027-01-31", f:2, x:172, y:132, gals:[899], where:"Floor 2 · Gallery 899",
   d:"More than 120 works tracing Lee Krasner and Jackson Pollock, who met in 1941 and shaped each other's art until Pollock's death. The first big New York show for either artist in over 20 years.",
   how:"Take the Grand Staircase up and walk into European Paintings, then bear left toward the 19th-century galleries. The exhibition hall sits between the two.", url:"krasner-and-pollock-past-continuous"},
+ {t:"Christmas Tree and Neapolitan Baroque Crèche", start:null, end:"2027-01-06", f:1, x:null, y:null, gals:[305], where:"Floor 1 · Gallery 305",
+  d:"The Met's holiday tree, a lit 20-foot blue spruce, rises over an 18th-century Neapolitan Nativity scene with lifelike figures and silk-robed angels. There are no tree-lighting ceremonies this year.",
+  how:"Walk around the Grand Staircase from the Great Hall into Medieval Art. The tree stands in the Medieval Sculpture Hall in front of the Spanish choir screen.", url:"christmas-tree-and-neapolitan-baroque-creche-2026"},
  {t:"Costume Art", start:null, end:"2027-01-10", f:1, x:250, y:226, gals:[99], where:"Floor 1 · Gallery 099",
   d:"The Costume Institute pairs garments with artworks from across the Met, grouped by body type, to show how clothing and the body shape each other.",
   how:"From the Great Hall, walk around the right side of the Grand Staircase. The Costume Institute galleries are just behind it, between Medieval Art and Egyptian Art.", url:"costume-art"},
@@ -928,12 +931,6 @@ const EXHIBS = [
  {t:"David Hartt: Peripheries", start:null, end:"2027-02-07", f:1, x:372, y:56, gals:[735], where:"Floor 1 · Gallery 735",
   d:"A two-screen video installation built around John Vanderlyn's 1818–19 panorama of Versailles, shifting the view from Paris to its edges.",
   how:"In the American Wing, through the Engelhard Court to the round panorama room.", url:"david-hartt-peripheries"},
- {t:"P. S. Art 2026: Celebrating the Creative Spirit of New York City Kids", start:null, end:"2026-10-26", f:0, x:null, y:null, gals:[], where:"Ground floor · Uris Center for Education",
-  d:"125 works by New York City public school students, from pre-K through 12th grade.",
-  how:"On the ground floor by the 81st Street entrance, in the education center.", url:"p-s-art-2026-celebrating-the-creative-spirit-of-new-york-city-kids"},
- {t:"Futurism, Constructivism, and Dada in Georgia, 1917–1928", start:null, end:"2026-10-27", f:1, x:158, y:294, gals:[], where:"Floor 1 · Thomas J. Watson Library",
-  d:"Avant-garde books and magazines made in Tbilisi in the 1910s and 1920s.",
-  how:"In the Watson Library, between the Greek and Roman galleries and European sculpture. Ask a guard to point you to the entrance.", url:"futurism-constructivism-and-dada-in-georgia-1917-1928"},
  {t:"Chasing Clouds", start:null, end:"2027-02-28", f:2, x:150, y:188, gals:[852], where:"Floor 2 · Gallery 852",
   d:"How artists, scientists and photographers pictured clouds from the early 1800s to the 1920s, ending with Alfred Stieglitz's Equivalents.",
   how:"From the top of the Grand Staircase, walk through Drawings and Prints toward the 19th-century paintings. The photography galleries are along the way.", url:"chasing-clouds"},
@@ -983,6 +980,9 @@ const EXHIBS = [
  {t:"The American Guitar: A Twentieth-Century Icon", start:"2027-03-21", end:null, f:1.5, x:null, y:null, gals:[773], where:"Floor 1 mezzanine · Gallery 773",
   d:"A new permanent guitar gallery covering the instrument's golden age, about 1900 to 1970.",
   how:"On the American Wing mezzanine, up the stairs or elevator from the Engelhard Court.", url:"the-american-guitar-a-twentieth-century-icon"},
+ {t:"extraORDINARY: Fashion and the Poetics of the Everyday", start:"2027-05-09", end:"2028-01-09", f:1, x:null, y:null, gals:[99], where:"Floor 1 · Gallery 099",
+  d:"The Costume Institute's spring 2027 show on how designers turn everyday clothes and materials, like jeans, T-shirts, puffer coats, paper and plastic, into something extraordinary.",
+  how:"From the Great Hall, walk around the right side of the Grand Staircase. The Costume Institute galleries are just behind it, between Medieval Art and Egyptian Art.", url:"extraordinary-fashion-and-the-poetics-of-the-everyday"},
  {t:"Felix Gonzalez-Torres: The Spaces Between", start:"2027-06-10", end:"2027-10-18", f:0, x:null, y:null, gals:[], where:"Throughout the museum",
   d:"More than 40 works installed around the Met, including pieces where visitors take candy or paper.",
   how:"Works are spread through the building. Pick up a map at the information desk.", url:"felix-gonzalez-torres-the-spaces-between"},
@@ -996,7 +996,7 @@ const EXHIBS = [
   d:"Rembrandt's take on Greek and Roman history and myth, organized with the Louvre.",
   how:"Take the Grand Staircase up and walk into European Paintings, then bear left toward the 19th-century galleries.", url:"rembrandt-and-the-ancients"}
 ];
-const EXHIBS_CHECKED = "November 1, 2026";
+const EXHIBS_CHECKED = "December 1, 2026";
 
 const WC_HINTS = [{f:1, x:34, y:321, t:"G↓"}, {f:1, x:182, y:32, t:"G↓"}];
 // Tiers are an editorial judgment: what to prioritize on a short visit.
@@ -1121,7 +1121,7 @@ const PLAN = {"1":{"shell":"M222.7 248.3L166.4 248.3L165 247L165.3 234.5L163.9 2
 
 </script>
 <script>
-const APP_VERSION = "Nov 1, 2026 · 1:39 PM";
+const APP_VERSION = "Dec 1, 2026 · 8:42 AM";
 const $ = s => document.querySelector(s);
 const svgNS = "http://www.w3.org/2000/svg";
 const byId = id => Z.find(z => z.id === id);
